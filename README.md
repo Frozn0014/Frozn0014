@@ -20,3 +20,27 @@
 ![](https://readme-stats-amber-eight.vercel.app/api/top-langs?username=Frozn0014&langs_count=8&hide=cmake&theme=transparent&layout=donut-vertical)
 
 <sup>Unfortunately most of my TypeScript repositories are in an organization, so they are not included here :(</sup>
+
+<!-- cool-readme:start -->
+<!-- Cards by github-cool-readme: https://github.com/pedrocatalao/github-cool-readme -->
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Frozn0014/Frozn0014/cards/summary-dark.svg">
+  <img src="https://raw.githubusercontent.com/Frozn0014/Frozn0014/cards/summary-light.svg" width="400" alt="GitHub stats">
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Frozn0014/Frozn0014/cards/languages-dark.svg">
+  <img src="https://raw.githubusercontent.com/Frozn0014/Frozn0014/cards/languages-light.svg" width="400" alt="Most used languages">
+</picture>
+</p>
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Frozn0014/Frozn0014/cards/contributions-dark.svg">
+  <img src="https://raw.githubusercontent.com/Frozn0014/Frozn0014/cards/contributions-light.svg" width="400" alt="Notable contributions">
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Frozn0014/Frozn0014/cards/weekly-dark.svg">
+  <img src="https://raw.githubusercontent.com/Frozn0014/Frozn0014/cards/weekly-light.svg" width="400" alt="Weekly rhythm">
+</picture>
+</p>
+<!-- cool-readme:end -->
